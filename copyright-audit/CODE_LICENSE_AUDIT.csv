@@ -1,0 +1,8 @@
+ComponentOrFile,Category,Origin,LicenseType,VerificationStatus,RiskLevel,RecommendedAction
+frontend/src/components/ui/MinimalistHero.jsx,UI Component,Custom React + Framer Motion implementation,Project Proprietary,VERIFIED,LOW,None
+frontend/src/components/product/ProductGallery.jsx,UI Component,Custom React + Tailwind implementation,Project Proprietary,VERIFIED,LOW,None
+frontend/src/components/product/ProductLightbox.jsx,UI Component,Custom React Portal Lightbox,Project Proprietary,VERIFIED,LOW,None
+frontend/src/components/common/TurnstileCaptcha.jsx,Security Component,Custom HTML5 Canvas CAPTCHA,Project Proprietary,VERIFIED,LOW,None
+frontend/src/components/auth/*,Auth UI,Custom Glassmorphism Auth Components,Project Proprietary,VERIFIED,LOW,None
+backend/controllers/authController.js,Backend API,Custom Express + Mongoose + JWT + OTP,Project Proprietary,VERIFIED,LOW,None
+backend/controllers/contactController.js,Backend API,Custom Express + Mongoose + Nodemailer,Project Proprietary,VERIFIED,LOW,None

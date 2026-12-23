@@ -1,0 +1,6 @@
+AssetName,Type,Source,LicenseType,CommercialUse,AttributionRequired,VerificationStatus,RiskLevel
+Poppins,Font,Google Fonts (index.html),SIL Open Font License 1.1 (OFL-1.1),Yes,No (do not sell font alone),VERIFIED,LOW
+Inter,Font,Google Fonts (index.html),SIL Open Font License 1.1 (OFL-1.1),Yes,No (do not sell font alone),VERIFIED,LOW
+lucide-react,Icon Library,npm package (lucide-react),ISC License,Yes,Retain ISC notice in bundle/notices,VERIFIED,LOW
+Custom Canvas CAPTCHA,Graphic,Custom HTML5 Canvas,Project Proprietary,Yes,No,VERIFIED,LOW
+Google Maps Embed,External Embed,Google Maps iframe (ContactUs.jsx),Google Maps Platform Terms of Service,Yes (within embed TOS),Google attribution preserved by iframe,VERIFIED,LOW

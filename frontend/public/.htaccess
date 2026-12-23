@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /demo/hf-power/
+
+    RewriteRule ^index\.html$ - [L]
+
+    RewriteRule ^api(/|$) - [L,NC]
+    RewriteRule ^assets(/|$) - [L,NC]
+
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{HTTP_ACCEPT} text/html [NC]
+    RewriteRule ^ index.html [L]
+</IfModule>

@@ -1,0 +1,39 @@
+{
+  "name": "hf-power-admin-backend",
+  "version": "1.0.0",
+  "description": "HF Power Technologies Admin Authentication Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "seed:catalog:dry-run": "node scripts/seedCatalog.js --dry-run",
+    "seed:products": "node scripts/seedCatalog.js --products",
+    "seed:applications": "node scripts/seedCatalog.js --applications",
+    "seed:catalog": "node scripts/seedCatalog.js",
+    "migrate:homepage:dry-run": "node scripts/migrateHomepageOverrides.js",
+    "migrate:homepage": "node scripts/migrateHomepageOverrides.js --apply",
+    "seed:clients:dry-run": "node scripts/seedClients.js --dry-run",
+    "seed:clients": "node scripts/seedClients.js",
+    "seed:about:dry-run": "node scripts/seedAbout.js --dry-run",
+    "seed:about": "node scripts/seedAbout.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemailer": "^11.1.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

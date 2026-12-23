@@ -1,0 +1,8 @@
+Page,SourceFile,ContentType,PossibleOrigin,VerificationStatus,RiskLevel,RecommendedAction
+Home,frontend/src/data/heroSlidesData.js,Hero titles & descriptions,Developed for HF Power Technologies / Original site,UNVERIFIED,LOW,Confirm marketing copy with client
+About Us,frontend/src/pages/AboutUs.jsx,Company history Vision Mission FAQs,Original HF Power website (hfpowertech.com),UNVERIFIED,LOW,Confirm written authorization to reuse original site copy
+Products (IPSU),frontend/src/data/productData.js,Technical specs & overview,Original HF Power website (hfpowertech.com),UNVERIFIED,LOW,Confirm technical specifications with HF Power engineers
+Applications (6 pages),frontend/src/data/applicationData.js,Process descriptions & specs,Original HF Power website (hfpowertech.com),UNVERIFIED,LOW,Confirm technical specifications with HF Power engineers
+Industries,frontend/src/data/industriesPageData.js,Sector descriptions,Original HF Power website (hfpowertech.com),UNVERIFIED,LOW,Confirm sector descriptions with client
+Gallery,frontend/src/data/galleryData.js,Image titles & categories,Original HF Power website (hfpowertech.com),UNVERIFIED,LOW,Confirm gallery captions with client
+Contact Us,frontend/src/pages/ContactUs.jsx,Address phone email,Original HF Power website (hfpowertech.com),VERIFIED,LOW,Verified against company contact details
